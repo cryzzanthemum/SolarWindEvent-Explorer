@@ -1,0 +1,119 @@
+{
+  "note": "All results describe temporal association only; retrospective single-site solar-wind screening does not establish causation.",
+  "hourly_block_bootstrap_7d": {
+    "n_week_blocks": 627,
+    "n_resamples": 1000,
+    "flagged_mean_dst_nt": -29.94,
+    "unflagged_mean_dst_nt": -9.28,
+    "mean_diff_nt": -20.66,
+    "mean_diff_95ci_nt": [
+      -24.02,
+      -17.79
+    ],
+    "storm_rate_le_m50_flagged_pct": 25.38,
+    "storm_rate_le_m50_unflagged_pct": 1.0,
+    "storm_relative_risk": 25.43,
+    "storm_relative_risk_95ci": [
+      20.62,
+      31.9
+    ]
+  },
+  "out_of_sample_val_test": {
+    "n_week_blocks": 201,
+    "n_resamples": 1000,
+    "flagged_mean_dst_nt": -20.8,
+    "unflagged_mean_dst_nt": -8.74,
+    "mean_diff_nt": -12.06,
+    "mean_diff_95ci_nt": [
+      -17.4,
+      -6.79
+    ],
+    "storm_rate_le_m50_flagged_pct": 12.41,
+    "storm_rate_le_m50_unflagged_pct": 0.56,
+    "storm_relative_risk": 22.03,
+    "storm_relative_risk_95ci": [
+      12.9,
+      36.06
+    ]
+  },
+  "event_level_spearman_vs_dst_min": {
+    "b_z_min_nt": {
+      "spearman_rho": 0.7106,
+      "p_value": 1.433e-81
+    },
+    "bz_south_hours_le_m5": {
+      "spearman_rho": -0.7103,
+      "p_value": 1.73e-81
+    },
+    "e_y_max_mvm": {
+      "spearman_rho": -0.7611,
+      "p_value": 5.23e-100
+    },
+    "b_mag_max_nt": {
+      "spearman_rho": -0.5453,
+      "p_value": 7.676e-42
+    },
+    "v_sw_max_kms": {
+      "spearman_rho": -0.4514,
+      "p_value": 1.291e-27
+    },
+    "n_p_max_cm3": {
+      "spearman_rho": -0.1401,
+      "p_value": 0.001319
+    },
+    "peak_score_if": {
+      "spearman_rho": -0.5191,
+      "p_value": 2.005e-37
+    },
+    "duration_hours": {
+      "spearman_rho": -0.4194,
+      "p_value": 1.068e-23
+    }
+  },
+  "by_evidence_grade": {
+    "Ambiguous / mixed": {
+      "n_events": 51,
+      "median_dst_min_nt": -6.0,
+      "iqr_dst_min_nt": 13.0,
+      "moderate_storm_pct": 3.9,
+      "intense_storm_pct": 0.0
+    },
+    "Catalogue matched": {
+      "n_events": 465,
+      "median_dst_min_nt": -42.0,
+      "iqr_dst_min_nt": 36.0,
+      "moderate_storm_pct": 39.8,
+      "intense_storm_pct": 6.0
+    },
+    "No support found": {
+      "n_events": 4,
+      "median_dst_min_nt": -39.0,
+      "iqr_dst_min_nt": 22.8,
+      "moderate_storm_pct": 25.0,
+      "intense_storm_pct": 0.0
+    },
+    "Signature consistent": {
+      "n_events": 3,
+      "median_dst_min_nt": -33.0,
+      "iqr_dst_min_nt": 19.0,
+      "moderate_storm_pct": 33.3,
+      "intense_storm_pct": 0.0
+    }
+  },
+  "isolated_vs_overlapping": {
+    "isolated_intervals": {
+      "n_events": 375,
+      "median_dst_min_nt": -36.0,
+      "median_dst_delta_nt": -32.0,
+      "moderate_storm_pct": 33.3,
+      "intense_storm_pct": 5.9
+    },
+    "overlapping_or_preconditioned": {
+      "n_events": 148,
+      "median_dst_min_nt": -45.0,
+      "median_dst_delta_nt": -20.5,
+      "moderate_storm_pct": 43.2,
+      "intense_storm_pct": 4.1
+    }
+  }
+}

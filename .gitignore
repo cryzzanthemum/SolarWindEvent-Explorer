@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Notebooks, archives & OS artifacts
+.ipynb_checkpoints/
+*.zip
+.DS_Store
+Thumbs.db

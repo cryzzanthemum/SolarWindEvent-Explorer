@@ -1,0 +1,112 @@
+# Solar Wind Anomaly Detection — Study Configuration
+# All timestamps are UTC (ISO-8601).
+
+project:
+  name: "solar-wind-anomaly"
+  title: "Detection of Unusual Variations in Solar Wind Conditions"
+  random_seed: 42
+
+study_window:
+  start_utc: "2009-01-01T00:00:00Z"
+  end_utc: "2020-12-31T23:00:00Z"
+  years: [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]
+  cadence: "1h"
+  solar_cycle_context: "Solar Cycle 24 (minimum 2009 through minimum 2020), selected for 100% WDC Kyoto Final Dst coverage and full overlap with ACE/Wind OMNI2 and ICME/SIR catalogues."
+
+splits:
+  # Blocked, time-ordered splits with 31-day (744 h) purge gaps exceeding
+  # the longest trailing rolling feature window (27 days = 648 h, one Bartels rotation).
+  train:
+    start_utc: "2009-01-01T00:00:00Z"
+    end_utc: "2016-12-31T23:00:00Z"
+  purge_1:
+    start_utc: "2017-01-01T00:00:00Z"
+    end_utc: "2017-01-31T23:00:00Z"
+  validation:
+    start_utc: "2017-02-01T00:00:00Z"
+    end_utc: "2018-12-31T23:00:00Z"
+  purge_2:
+    start_utc: "2019-01-01T00:00:00Z"
+    end_utc: "2019-01-31T23:00:00Z"
+  test:
+    start_utc: "2019-02-01T00:00:00Z"
+    end_utc: "2020-12-31T23:00:00Z"
+
+sources:
+  omni2:
+    base_url: "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni"
+    doc_url: "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2.text"
+    file_pattern: "omni2_{year}.dat"
+    timestamp_convention: "bin_start_utc"
+    coordinate_system_bz: "GSM"
+  wdc_dst:
+    hapi_base_url: "https://wdc.kugi.kyoto-u.ac.jp/hapi"
+    dataset_id: "hour_dst_final"
+    doi: "10.17593/14515-74000"
+    timestamp_convention: "bin_center_utc_floored_to_hour"
+    fill_value: 99999
+  richardson_cane_icme:
+    url: "https://izw1.caltech.edu/ACE/ASC/DATA/level3/icmetable2.htm"
+    doi: "10.7910/DVN/C2MHTH"
+  nguyen_catalogues:
+    doi: "10.57745/BYC2WC"
+    dataverse_api: "https://entrepot.recherche.data.gouv.fr/api/access/datafile"
+    files:
+      sir: 633163
+      icme: 633159
+      sheath: 633160
+
+core_parameters:
+  - name: "v_sw"
+    symbol: "V_sw"
+    unit: "km/s"
+    description: "Solar wind plasma bulk flow speed"
+    omni_word: 25
+    fill_value: 9999.0
+    valid_min: 100.0
+    valid_max: 2500.0
+  - name: "n_p"
+    symbol: "N_p"
+    unit: "cm^-3"
+    description: "Solar wind proton number density"
+    omni_word: 24
+    fill_value: 999.9
+    valid_min: 0.05
+    valid_max: 500.0
+  - name: "t_p"
+    symbol: "T_p"
+    unit: "K"
+    description: "Solar wind proton kinetic temperature"
+    omni_word: 23
+    fill_value: 9999999.0
+    valid_min: 1000.0
+    valid_max: 2.0e7
+  - name: "b_mag"
+    symbol: "|B|"
+    unit: "nT"
+    description: "Hourly average interplanetary magnetic field magnitude (1/N sum |B|)"
+    omni_word: 9
+    fill_value: 999.9
+    valid_min: 0.05
+    valid_max: 200.0
+  - name: "b_z_gsm"
+    symbol: "B_z (GSM)"
+    unit: "nT"
+    description: "North-south interplanetary magnetic field component in GSM coordinates"
+    omni_word: 17
+    fill_value: 999.9
+    valid_min: -150.0
+    valid_max: 150.0
+
+evaluation:
+  # Catalogue matching parameters (fixed before held-out test evaluation)
+  matching_tolerance_hours: 12
+  min_iou_for_strong_match: 0.15
+  # Dst geomagnetic association parameters
+  dst_post_window_hours: 24
+  dst_pre_baseline_hours: 24
+  dst_storm_thresholds_nt:
+    moderate: -50.0
+    intense: -100.0
+  bootstrap_resamples: 1000
+  bootstrap_block_days: 7

@@ -1,0 +1,7 @@
+,rolling_mad,global_robust,classical_zscore,isolation_forest,local_outlier_factor,pca_reconstruction
+rolling_mad,1.0,0.3364,0.263,0.3528,0.1772,0.2201
+global_robust,0.3364,1.0,0.333,0.3182,0.1287,0.196
+classical_zscore,0.263,0.333,1.0,0.3508,0.1624,0.1967
+isolation_forest,0.3528,0.3182,0.3508,1.0,0.2819,0.4296
+local_outlier_factor,0.1772,0.1287,0.1624,0.2819,1.0,0.3323
+pca_reconstruction,0.2201,0.196,0.1967,0.4296,0.3323,1.0

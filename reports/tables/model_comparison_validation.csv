@@ -1,0 +1,7 @@
+detector,label,threshold,flagged_pct,flagged_hours_per_year,n_intervals,intervals_per_year,median_duration_h,rc_icme_recall,rc_icme_matched,sir_recall,sir_matched,all_cat_recall,all_cat_match_rate,all_cat_f1_proxy,unmatched_per_year,median_iou_all,median_onset_err_h
+rolling_mad,Rolling MAD (27d),3.29106,5.001,437.4,92,48.07,7.0,0.5882,10/17,0.5698,49/86,0.5327,0.6196,0.5729,18.29,0.0941,11.0
+global_robust,Global Robust Z,3.23756,5.049,441.5,66,34.49,6.0,0.3529,6/17,0.4302,37/86,0.3832,0.6212,0.474,13.06,0.0879,22.0
+classical_zscore,Classical Z-Score,3.07448,5.055,442.1,94,49.12,6.0,0.4118,7/17,0.6395,55/86,0.5701,0.6489,0.607,17.24,0.087,5.0
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,87,45.46,7.0,0.7059,12/17,0.6047,52/86,0.5701,0.7011,0.6289,13.59,0.0848,10.0
+local_outlier_factor,Local Outlier Factor,-0.21512,5.001,436.8,97,50.69,5.0,0.8235,14/17,0.5233,45/86,0.5234,0.5773,0.549,21.42,0.0558,16.0
+pca_reconstruction,PCA Recon. Error,0.81445,5.001,436.8,93,48.6,5.0,0.8235,14/17,0.5698,49/86,0.5514,0.6344,0.59,17.77,0.0638,8.0

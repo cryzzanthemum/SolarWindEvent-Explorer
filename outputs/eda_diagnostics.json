@@ -1,0 +1,12 @@
+{
+  "lag_27d_autocorrelation": {
+    "v_sw": 0.4609,
+    "b_mag": 0.1873,
+    "n_p": 0.1723,
+    "b_z_gsm": 0.0491,
+    "dst_nt": 0.2199
+  },
+  "p_dyn_vs_omni_corr": 0.99171,
+  "e_y_vs_omni_corr": 0.99977,
+  "ml_features_complete_pct": 98.488
+}

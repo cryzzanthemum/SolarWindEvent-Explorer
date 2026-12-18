@@ -1,0 +1,37 @@
+detector,label,threshold,flagged_pct,flagged_hours_per_year,n_intervals,intervals_per_year,median_duration_h,rc_icme_recall,rc_icme_matched,sir_recall,sir_matched,all_cat_recall,all_cat_match_rate,all_cat_f1_proxy,unmatched_per_year,median_iou_all,median_onset_err_h,experiment,setting
+rolling_mad,Rolling MAD (27d),4.01963,2.002,175.0,42,21.95,6.0,0.5294,9/17,0.3256,28/86,0.3178,0.8095,0.4564,4.18,0.0743,13.0,alert_rate_sweep,target_2pct
+global_robust,Global Robust Z,3.72219,2.049,179.2,37,19.33,6.0,0.2941,5/17,0.2558,22/86,0.2336,0.6757,0.3472,6.27,0.0556,21.88,alert_rate_sweep,target_2pct
+classical_zscore,Classical Z-Score,3.93276,2.002,175.0,44,22.99,5.5,0.2941,5/17,0.3605,31/86,0.3178,0.7727,0.4503,5.23,0.0702,5.0,alert_rate_sweep,target_2pct
+isolation_forest,Isolation Forest,0.0197,2.004,175.0,42,21.95,5.0,0.4706,8/17,0.3721,32/86,0.3364,0.8571,0.4832,3.14,0.0625,12.0,alert_rate_sweep,target_2pct
+local_outlier_factor,Local Outlier Factor,-0.12352,2.004,175.0,33,17.24,6.0,0.4118,7/17,0.2093,18/86,0.2243,0.7273,0.3429,4.7,0.0498,21.5,alert_rate_sweep,target_2pct
+pca_reconstruction,PCA Recon. Error,0.99946,2.004,175.0,39,20.38,6.0,0.5294,9/17,0.2674,23/86,0.2617,0.7179,0.3836,5.75,0.0776,7.0,alert_rate_sweep,target_2pct
+rolling_mad,Rolling MAD (27d),3.29106,5.001,437.4,92,48.07,7.0,0.5882,10/17,0.5698,49/86,0.5327,0.6196,0.5729,18.29,0.0941,11.0,alert_rate_sweep,target_5pct
+global_robust,Global Robust Z,3.23756,5.049,441.5,66,34.49,6.0,0.3529,6/17,0.4302,37/86,0.3832,0.6212,0.474,13.06,0.0879,22.0,alert_rate_sweep,target_5pct
+classical_zscore,Classical Z-Score,3.07448,5.055,442.1,94,49.12,6.0,0.4118,7/17,0.6395,55/86,0.5701,0.6489,0.607,17.24,0.087,5.0,alert_rate_sweep,target_5pct
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,87,45.46,7.0,0.7059,12/17,0.6047,52/86,0.5701,0.7011,0.6289,13.59,0.0848,10.0,alert_rate_sweep,target_5pct
+local_outlier_factor,Local Outlier Factor,-0.21512,5.001,436.8,97,50.69,5.0,0.8235,14/17,0.5233,45/86,0.5234,0.5773,0.549,21.42,0.0558,16.0,alert_rate_sweep,target_5pct
+pca_reconstruction,PCA Recon. Error,0.81445,5.001,436.8,93,48.6,5.0,0.8235,14/17,0.5698,49/86,0.5514,0.6344,0.59,17.77,0.0638,8.0,alert_rate_sweep,target_5pct
+rolling_mad,Rolling MAD (27d),2.86659,8.007,700.2,132,68.97,7.0,0.6471,11/17,0.7326,63/86,0.6822,0.553,0.6109,30.83,0.1104,14.0,alert_rate_sweep,target_8pct
+global_robust,Global Robust Z,2.90911,8.007,700.2,100,52.25,7.0,0.4706,8/17,0.5698,49/86,0.4953,0.53,0.5121,24.56,0.1095,14.0,alert_rate_sweep,target_8pct
+classical_zscore,Classical Z-Score,2.75451,8.013,700.7,110,57.48,8.0,0.4118,7/17,0.6977,60/86,0.6168,0.6,0.6083,22.99,0.1079,5.5,alert_rate_sweep,target_8pct
+isolation_forest,Isolation Forest,-0.03847,8.005,699.1,124,64.79,8.0,0.7647,13/17,0.7558,65/86,0.7009,0.6048,0.6494,25.6,0.1222,10.0,alert_rate_sweep,target_8pct
+local_outlier_factor,Local Outlier Factor,-0.25913,8.005,699.1,165,86.22,5.0,0.8824,15/17,0.7674,66/86,0.7383,0.4788,0.5809,44.94,0.0862,13.0,alert_rate_sweep,target_8pct
+pca_reconstruction,PCA Recon. Error,0.72236,8.005,699.1,147,76.81,6.0,0.8235,14/17,0.7907,68/86,0.7477,0.5442,0.6299,35.01,0.1051,8.0,alert_rate_sweep,target_8pct
+rolling_mad,Rolling MAD (27d),2.69796,10.02,876.3,163,85.17,7.0,0.7059,12/17,0.7791,67/86,0.729,0.4785,0.5778,44.42,0.1291,10.5,alert_rate_sweep,target_10pct
+global_robust,Global Robust Z,2.74793,10.032,877.3,111,58.0,8.0,0.5294,9/17,0.6163,53/86,0.5607,0.5405,0.5505,26.65,0.1216,14.0,alert_rate_sweep,target_10pct
+classical_zscore,Classical Z-Score,2.54488,10.008,875.2,132,68.97,8.0,0.4706,8/17,0.7674,66/86,0.6822,0.553,0.6109,30.83,0.135,10.0,alert_rate_sweep,target_10pct
+isolation_forest,Isolation Forest,-0.04664,10.003,873.7,161,84.13,8.0,0.8235,14/17,0.8256,71/86,0.7664,0.5093,0.6119,41.28,0.1429,9.5,alert_rate_sweep,target_10pct
+local_outlier_factor,Local Outlier Factor,-0.27764,10.003,873.7,200,104.51,6.0,0.8824,15/17,0.7907,68/86,0.7664,0.41,0.5342,61.66,0.1024,12.5,alert_rate_sweep,target_10pct
+pca_reconstruction,PCA Recon. Error,0.67442,10.003,873.7,177,92.49,7.0,0.8235,14/17,0.8372,72/86,0.8131,0.4915,0.6127,47.03,0.1129,8.0,alert_rate_sweep,target_10pct
+rolling_mad,Rolling MAD (27d),4.048,5.001,437.4,64,33.44,8.0,0.5882,10/17,0.4419,38/86,0.4112,0.6875,0.5146,10.45,0.1056,10.5,rolling_window_sweep,window_168h
+rolling_mad,Rolling MAD (27d),3.7097,5.007,437.9,71,37.1,8.0,0.5882,10/17,0.4419,38/86,0.4206,0.6338,0.5056,13.59,0.1104,12.0,rolling_window_sweep,window_336h
+rolling_mad,Rolling MAD (27d),3.29106,5.001,437.4,92,48.07,7.0,0.5882,10/17,0.5698,49/86,0.5327,0.6196,0.5729,18.29,0.0941,11.0,rolling_window_sweep,window_648h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,113,59.05,4.0,0.7059,12/17,0.6047,52/86,0.5888,0.5575,0.5727,26.13,0.065,11.0,intervalization_sweep,minDur2h_gap1h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,100,52.25,6.0,0.7059,12/17,0.6395,55/86,0.5981,0.64,0.6184,18.81,0.0784,10.0,intervalization_sweep,minDur2h_gap3h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,93,48.6,8.0,0.7059,12/17,0.6395,55/86,0.5888,0.6774,0.63,15.68,0.0918,8.0,intervalization_sweep,minDur2h_gap6h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,89,46.51,5.0,0.7059,12/17,0.5698,49/86,0.5421,0.6517,0.5918,16.2,0.0667,11.5,intervalization_sweep,minDur3h_gap1h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,87,45.46,7.0,0.7059,12/17,0.6047,52/86,0.5701,0.7011,0.6289,13.59,0.0848,10.0,intervalization_sweep,minDur3h_gap3h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,84,43.89,9.0,0.7059,12/17,0.6163,53/86,0.5701,0.7262,0.6387,12.02,0.0985,8.0,intervalization_sweep,minDur3h_gap6h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,42,21.95,9.5,0.6471,11/17,0.3721,32/86,0.3551,0.9048,0.5101,2.09,0.0934,8.0,intervalization_sweep,minDur6h_gap1h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,51,26.65,10.0,0.5882,10/17,0.4302,37/86,0.3925,0.8235,0.5316,4.7,0.1197,7.0,intervalization_sweep,minDur6h_gap3h
+isolation_forest,Isolation Forest,-0.01752,5.001,436.8,60,31.35,11.5,0.6471,11/17,0.4767,41/86,0.4299,0.7667,0.5509,7.32,0.1328,7.0,intervalization_sweep,minDur6h_gap6h
