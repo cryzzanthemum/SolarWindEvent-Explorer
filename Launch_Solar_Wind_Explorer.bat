@@ -1,6 +1,6 @@
 @echo off
 title Solar Wind Event Explorer
-cd /d "C:\Users\krish\.gemini\antigravity\scratch\solar-wind-anomaly"
+cd /d "C:\Users\krish\Desktop\Helios Project\solar-wind-anomaly"
 echo Starting Solar Wind Event Explorer...
 echo Your browser will open automatically at http://localhost:8501
 echo Close this window whenever you want to stop the app.
